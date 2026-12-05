@@ -1,0 +1,1 @@
+sadly,because i want you to downloade this faster,i remove all the software and auto init program

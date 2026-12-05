@@ -1,0 +1,1 @@
+sorry,i didnt use english to write the instruction.(because im a chinese),so if every one want to use it,you need to do some more works(there minght be grammar mistakes )

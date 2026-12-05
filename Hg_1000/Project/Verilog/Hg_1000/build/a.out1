@@ -1,0 +1,24 @@
+**** module/scope: zis_alu
+     Flip-Flops   : 544
+     Logic Gates  : 760
+     ADDER[33]: 3 units
+     EQUALITY[32]: 2 units
+     MAGNITUDE[32]: 1 units
+     MUX[2]: 96 slices
+     LPM[5]: 37 unaccounted
+     LPM[6]: 1 unaccounted
+     LPM[7]: 1 unaccounted
+     LOG[13]: 18 unaccounted
+     LOG[14]: 1 unaccounted
+**** TOTALS
+     Flip-Flops   : 544
+     Logic Gates  : 760
+     ADDER[33]: 3 units
+     EQUALITY[32]: 2 units
+     MAGNITUDE[32]: 1 units
+     MUX[2]: 96 slices
+     LPM[5]: 37 unaccounted
+     LPM[6]: 1 unaccounted
+     LPM[7]: 1 unaccounted
+     LOG[13]: 18 unaccounted
+     LOG[14]: 1 unaccounted
